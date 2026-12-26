@@ -15,7 +15,11 @@ let package = Package(
         .library(name: "OCI", targets: ["OCI"])
     ],
     targets: [
-        .target(name: "OCI")
+        .target(name: "OCI"),
+        .testTarget(
+            name: "OCI Tests",
+            dependencies: [.target(name: "OCI")]
+        ),
     ],
     swiftLanguageModes: [.v6]
 )
