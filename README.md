@@ -1,5 +1,7 @@
 # oci-publications
 
+Not affiliated with, endorsed by or certified by the Open Container Initiative.
+
 Use this package when you write a package for an Open Container Initiative specification and need the shared OCI namespace to put it in.
 
 Class: standard.
